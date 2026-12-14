@@ -1,5 +1,8 @@
 # Mirante app template
 
+> [!WARNING]
+> **Mirante is deprecated in favour of [Mirante Pages](https://github.com/rrgmc/mirantepages).** Mirante became too complex and hard to use, and Mirante Pages is a much simpler app. This repository is no longer maintained.
+
 Make your own build of [Mirante](https://github.com/rrgmc/mirante), a personal desktop dashboard, with the modules you choose. This repository holds only a manifest, `mirante.json`, and the few files that build it. GitHub Actions builds, tests and packages your app for Windows, macOS and Linux, and publishes each release.
 
 Custom builds are on trial. Until the trial ends, the official app stays [`mirante`](https://github.com/rrgmc/mirante), and this template may change.
